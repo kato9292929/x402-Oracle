@@ -1,0 +1,7 @@
+{
+  "framework": "nextjs",
+  "regions": ["nrt1"],
+  "env": {
+    "NETWORK_ID": "eip155:8453"
+  }
+}
